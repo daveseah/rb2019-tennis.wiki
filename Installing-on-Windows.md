@@ -51,7 +51,7 @@ git clone https://github.com/daveseah/bp2019-pong.git
 cd bp2019-pong
 cd game
 npm ci
-``
+```
 Then do the regular running thing in PowerShell. You'll need **two PowerShell** windows:
 
 * in window one: `npm run server`
