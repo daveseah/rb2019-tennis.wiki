@@ -92,3 +92,11 @@ You **must close and reopen terminal** for nvm to work. So do that now, then ope
 nvm --version
 ```
 That should produce a number like `0.34.0`, which is the version of nvm that was installed.
+
+## Appendix B: Multiple Users
+
+I set up a deployment account that does not have admin access. Had to do the following:
+* as admin, `chmod -R /usr/local/opt/nvm a+rx` to give read/execute permission to all users
+* as deployment account, follow the instructions in **Appendix A**
+
+
