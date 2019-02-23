@@ -28,7 +28,9 @@ Open a **Terminal** window and do the following:
 
 1. **Install XCode Command Line Tools** - `xcode-select --install`
 2. **Install node installer installer** - Go to [homebrew][homebrew] and copy/paste the entire script string that begins with `/usr/bin/ruby -e`...then `brew doctor` to check that everything is okor`
-3. **Install node installer** - We use [nvm][nvm], which officially doesn't support `brew`, but we will use it anyway because it's easy: `brew install nvm` and ***follow the instructions*** to set everything up (see appendix A)
+3. **Install node installer** - We use [nvm][nvm], so install by typing `brew install nvm` 
+
+NOTE: Installing `nvm` via HomeBrew requires additional instructions: see Appendix A!
 
 ## Prepping Development Folder
 
@@ -73,9 +75,12 @@ cat >> ~/.bash_profile
 ```
 After typing the above `cat` line, copy/paste the following into the waiting terminal...
 ```
+## NVM SETUP
 export NVM_DIR="$HOME/.nvm"
 [-s "/usr/local/opt/nvm/nvm.sh" ] && . "/usr/local/opt/nvm/nvm.sh" # This loads nvm
 [-s "/usr/local/opt/nvm/etc/bash_completion" ] && . "/usr/local/opt/nvm/etc/bash_completion" # this loads bash completion
+## END NVM SETUP
+
 ```
 ...and then press **CTRL-D** on your keyboard to finish using terminal input. This will then write everything in the buffer to the file, which you can confirm happened by typing:
 ```
