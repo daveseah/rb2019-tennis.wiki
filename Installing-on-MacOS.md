@@ -5,10 +5,10 @@ If you have a Mac that doesn't yet have a **command line development environment
 
 We'll be installing several tools:
 
-* We install **git** using **Xcode command line tools**. 
+* We install **Git** using **Xcode command line tools**. 
 * We install **[Homebrew][homebrew]** using their instructions.
-* We use Homebrew to install **nvm**, the [Node Version Manager][nvm].
-* We use nvm to install **node** and **npm**, the NodeJS and Node Package Manager.
+* We use Homebrew to install **[nvm][nvm]**, the Node Version Manager.
+* We use nvm to install a version of **node** and **npm**, the NodeJS runtime and Package Manager.
 
 ```
 *** IMPORTANT NOTE ***
