@@ -58,11 +58,9 @@ Creating default alias: default -> v10.15.1
 ```
 Node is installed! Confirm by typing:
 ```
-node --version
-(outputs)
-v10.15.1
+  node --version
 ```
-HOORAY YOU ARE DONE
+You should see a string like `v10.15.1` appear! HOORAY YOU ARE DONE!
 
 ---
 
