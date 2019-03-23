@@ -3,17 +3,12 @@
 
 If you have a Mac that doesn't yet have a **command line development environment** installed, here's what I do! These instructions have been most recently tested on February 23, 2019 on a 2014 Mac Mini running macOS 10.14.3 Mojave.
 
-```
-TL;DR    We will use Homebrew to install nvm. 
-         Then, we will use nvm to install node/npm.
-```
 We'll be installing several tools:
 
-* Apple's **XCode Command Line Tools** are extra programs not usually included on a Macintosh because they're of interest only to software developers. They are a prerequisite to run other tools we'll be installing. 
-* The XCode Command Line Tools include **Git**, the source control software that is essential to our code sharing workflow.
-* For other command line tools not provided by Apple, we will use the **HomeBrew** package manager, which simplifies installation considerably.
-* Our system uses **NodeJS**, which is a hugely popular runtime environment for system programming using Javascript. It includes the **Node Package Manager** (npm) which is used to install and manage the thousands of NodeJS packages (including YOURS) available. 
-* Sometimes you need to ensure that your program works with a *SPECIFIC* version of NodeJS/Node Package Manager. We use **Node Version Manager** (nvm) to select the specific version for our project via a special `.nvmrc` file that is included in the repo.
+* We install **git** using **Xcode command line tools**. 
+* We install **Homebrew** using their instructions.
+* We use Homebrew to install **nvm**, the Node Version Manager.
+* We use nvm to install **node** and **npm**, the NodeJS and Node Package Manager.
 
 ```
 *** IMPORTANT NOTE ***
