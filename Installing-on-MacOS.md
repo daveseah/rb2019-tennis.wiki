@@ -73,19 +73,18 @@ Do the following in your user folder from the Terminal:
 * create nvm working directory: `mkdir .nvm`
 * add nvm configuration to your `.bash_profile`: (see below)
 
-These are the instructions to add to `~/.bash_profile` from my installation using `brew install nvm`. The following instructions will create the file if necessary then append text from the terminal input. Magical!
+To add nvm configuration, you have to add some scripts to your `.bash_profile`. 
 ```
 touch ~/.bash_profile
 cat >> ~/.bash_profile
 ```
-After typing the above `cat` line, copy/paste the following into the waiting terminal...
+After typing the above `cat` line, copy/paste the following lines into the waiting terminal...
 ```
 ## NVM SETUP
 export NVM_DIR="$HOME/.nvm"
 [ -s "/usr/local/opt/nvm/nvm.sh" ] && . "/usr/local/opt/nvm/nvm.sh"  # This loads nvm
 [ -s "/usr/local/opt/nvm/etc/bash_completion" ] && . "/usr/local/opt/nvm/etc/bash_completion"  # This loads nvm bash_completion
 ## END NVM SETUP
-
 ```
 ...and then press **CTRL-D** on your keyboard to finish using terminal input. This will then write everything in the buffer to the file, which you can confirm happened by typing:
 ```
@@ -97,6 +96,8 @@ You **must close and reopen terminal** for nvm to work. So do that now, then ope
 nvm --version
 ```
 That should produce a number like `0.34.0`, which is the version of nvm that was installed.
+
+If there is an **error** and you are sure there is no typo on your part, the script lines you pasted into `.bash_profile` may have changed from that is listed here; check the output of the `brew install nvm` command to see if they have changed.
 
 ## Appendix B: Multiple Users
 
