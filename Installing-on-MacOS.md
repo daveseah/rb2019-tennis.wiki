@@ -32,7 +32,7 @@ Open a **Terminal** window and do the following:
 2. **Install Homebrew** - Go to [homebrew][homebrew] and copy/paste the entire script string that begins with `/usr/bin/ruby -e`...then `brew doctor` to check that everything is ok
 3. **Install NVM** - We use [nvm][nvm], so install by typing `brew install nvm` 
 
-NOTE: Installing `nvm` via HomeBrew requires you to add some stuff to your user `~/` directory: see [Appendix A](#) below!
+NOTE: Installing `nvm` via HomeBrew requires you to add some stuff to your user `~/` directory: see [Appendix A](#appendix-a-nvm-installation-details) below!
 
 ## Prepping Development Folder
 
@@ -65,7 +65,7 @@ HOORAY YOU ARE DONE
 
 ## Appendix A: NVM Installation Details
 
-After using `brew install nvm` you have to do the following for **each user** if it's not just your account on the laptop. Everything here is put in your user folder in 
+After using `brew install nvm` you have to do the following for **each user** if it's not just your account on the laptop. Everything here is put in your user folder:
 
 * create nvm working directory: `mkdir ~/.nvm`
 * add nvm configuration to your `~/.bash_profile`: (see below)
