@@ -65,10 +65,13 @@ HOORAY YOU ARE DONE
 
 ## Appendix A: NVM Installation Details
 
-After using `brew install nvm` you have to do the following for **each user** if it's not just your account on the laptop. Everything here is put in your user folder:
+After using `brew install nvm` you have to do the following for **each user** if it's not just your account on the laptop. 
 
-* create nvm working directory: `mkdir ~/.nvm`
-* add nvm configuration to your `~/.bash_profile`: (see below)
+Do the following in your user folder from the Terminal:
+
+* change to user folder: `cd ~`
+* create nvm working directory: `mkdir .nvm`
+* add nvm configuration to your `.bash_profile`: (see below)
 
 These are the instructions to add to `~/.bash_profile` from my installation using `brew install nvm`. The following instructions will create the file if necessary then append text from the terminal input. Magical!
 ```
