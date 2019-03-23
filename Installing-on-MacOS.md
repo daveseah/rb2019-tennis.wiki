@@ -6,8 +6,8 @@ If you have a Mac that doesn't yet have a **command line development environment
 We'll be installing several tools:
 
 * We install **git** using **Xcode command line tools**. 
-* We install **Homebrew** using their instructions.
-* We use Homebrew to install **nvm**, the Node Version Manager.
+* We install **[Homebrew][homebrew]** using their instructions.
+* We use Homebrew to install **nvm**, the [Node Version Manager][nvm].
 * We use nvm to install **node** and **npm**, the NodeJS and Node Package Manager.
 
 ```
@@ -28,9 +28,9 @@ Open a **Terminal** window and do the following:
 
 1. **Install XCode Command Line Tools** - `xcode-select --install`
 2. **Install Homebrew** - Go to [homebrew][homebrew] and copy/paste the entire script string that begins with `/usr/bin/ruby -e`...then `brew doctor` to check that everything is ok
-3. **Install NVM** - We use [nvm][nvm], so install by typing `brew install nvm` 
+3. **Install NVM** - `brew install nvm` *
 
-NOTE: Installing `nvm` via HomeBrew requires you to add some stuff to your user `~/` directory: see [Appendix A](#appendix-a-nvm-installation-details) below!
+* NOTE: Installing `nvm` via HomeBrew requires you to add some stuff to your user `~/` directory: see [Appendix A](#appendix-a-nvm-installation-details) below!
 
 ## Prepping Development Folder
 
