@@ -30,7 +30,7 @@ Open a **Terminal** window and do the following:
 
 1. **Install XCode Command Line Tools** - `xcode-select --install`
 2. **Install Homebrew** - Go to [homebrew][homebrew] and copy/paste the entire script string that begins with `/usr/bin/ruby -e`...then `brew doctor` to check that everything is ok
-3. **Install NVM* - We use [nvm][nvm], so install by typing `brew install nvm` 
+3. **Install NVM** - We use [nvm][nvm], so install by typing `brew install nvm` 
 
 NOTE: Installing `nvm` via HomeBrew requires additional instructions: see Appendix A!
 
