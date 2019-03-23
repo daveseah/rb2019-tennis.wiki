@@ -4,7 +4,8 @@
 If you have a Mac that doesn't yet have a **command line development environment** installed, here's what I do! These instructions have been most recently tested on February 23, 2019 on a 2014 Mac Mini running macOS 10.14.3 Mojave.
 
 ```
-TL;DR: We will use Homebrew to install nvm. Then, we will install node/npm by using nvm.
+TL;DR: We will use Homebrew to install nvm. 
+       Then, we will install node/npm by using nvm.
 ```
 We'll be installing several tools:
 
