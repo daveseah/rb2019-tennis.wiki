@@ -53,7 +53,7 @@ Creating default alias: default -> v10.15.1
 ```
 Node is installed! Confirm by typing:
 ```
-  node --version
+node --version
 ```
 You should see a string like `v10.15.1` appear! HOORAY YOU ARE DONE!
 
